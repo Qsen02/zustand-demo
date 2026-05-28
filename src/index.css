@@ -15,6 +15,11 @@ body {
 main {
 	min-height: 100vh;
 	position: relative;
+	transition: background-color 0.7s ease, color 0.7s ease;
+}
+
+header{
+	transition: background-color 0.7s ease, color 0.7s ease;
 }
 
 .light {
@@ -49,7 +54,7 @@ header {
 }
 
 header i {
-	font-size: 1.5rem;
+	font-size: 2rem;
 	cursor: pointer;
 }
 

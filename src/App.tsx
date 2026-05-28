@@ -12,10 +12,18 @@ function App() {
 	return (
 		<>
 			<header className={themeState}>
-				<i
-					className="fa-solid fa-circle-half-stroke"
-					onClick={() => toggleTheme({ theme: themeState })}
-				></i>
+				<Activity mode={themeState === "dark" ? "visible" : "hidden"}>
+					<i
+						className="fa-solid fa-moon"
+						onClick={() => toggleTheme({ theme: themeState })}
+					></i>
+				</Activity>
+				<Activity mode={themeState === "light" ? "visible" : "hidden"}>
+					<i
+						className="fa-solid fa-sun"
+						onClick={() => toggleTheme({ theme: themeState })}
+					></i>
+				</Activity>
 				<button
 					onClick={() => toggleLanguage({ language: languageState })}
 					className={themeState}
