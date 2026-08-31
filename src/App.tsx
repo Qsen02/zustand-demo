@@ -7,7 +7,7 @@ function App() {
 	const toggleTheme = useTheme((state) => state.toggleTheme);
 
 	const languageState = useLanguage((state) => state.language);
-	const toggleLanguage = useLanguage((state) => state.toggleLanguage);
+	const toggleLanguage = useLanguage((state) => state.toggleLanguage)
 
 	return (
 		<>
